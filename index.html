@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idraulica Milano 2000 | Pronto Intervento 24/7 | +39 351 376 4679</title>
+    <style>
+        :root {
+            --primary: #0056b3;
+            --accent: #d9534f;
+            --dark: #222;
+            --light: #f8f9fa;
+        }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; line-height: 1.6; color: var(--dark); scroll-behavior: smooth; }
+        
+        /* Header */
+        header { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-weight: 800; font-size: 1.4rem; color: var(--primary); text-transform: uppercase; }
+        .phone-link { color: var(--accent); text-decoration: none; font-weight: bold; font-size: 1.1rem; border: 2px solid var(--accent); padding: 5px 15px; border-radius: 50px; transition: 0.3s; }
+        .phone-link:hover { background: var(--accent); color: white; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,40,80,0.85), rgba(0,40,80,0.85)), url('https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=1200') center/cover; color: white; padding: 80px 5%; text-align: center; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; line-height: 1.2; }
+        .hero p { font-size: 1.3rem; margin-bottom: 30px; opacity: 0.9; }
+        
+        .cta-box { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+        .btn { padding: 18px 35px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: 0.3s; text-transform: uppercase; }
+        .btn-emergency { background: var(--accent); color: white; font-size: 1.3rem; box-shadow: 0 4px 15px rgba(217, 83, 79, 0.4); }
+        .btn-emergency:hover { background: #c9302c; transform: translateY(-3px); }
+
+        /* Services */
+        .services { padding: 60px 5%; background: white; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--primary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { padding: 30px; background: var(--light); border-radius: 12px; border-bottom: 4px solid transparent; transition: 0.3s; }
+        .card:hover { border-bottom-color: var(--primary); transform: translateY(-5px); }
+        .card h3 { margin-top: 0; color: var(--primary); }
+
+        /* Reviews Section */
+        .reviews { background: var(--primary); color: white; padding: 50px 5%; text-align: center; }
+        .review-box { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 10px; max-width: 600px; margin: 0 auto; }
+        .stars { color: #ffd700; font-size: 1.5rem; letter-spacing: 5px; margin-bottom: 15px; }
+
+        /* Contact Area */
+        .contact { background: #f1f1f1; padding: 60px 5%; display: flex; flex-wrap: wrap; gap: 40px; }
+        .info { flex: 1; min-width: 300px; }
+        .form-container { flex: 1; min-width: 300px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; }
+        .submit-btn { background: var(--primary); color: white; border: none; width: 100%; padding: 15px; font-weight: bold; cursor: pointer; border-radius: 6px; }
+
+        footer { background: var(--dark); color: #888; text-align: center; padding: 30px; font-size: 0.9rem; }
+        footer strong { color: white; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .header { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Idraulica Milano 2000</div>
+    <a href="tel:+393513764679" class="phone-link">📞 +39 351 376 4679</a>
+</header>
+
+<section class="hero">
+    <h1>Emergenza Idraulico a Milano?</h1>
+    <p>Interventi rapidi e risolutivi in città e provincia. Attivi 24h su 24.</p>
+    <div class="cta-box">
+        <a href="tel:+393513764679" class="btn btn-emergency">Chiama Ora: 351 376 4679</a>
+    </div>
+</section>
+
+<section id="servizi" class="services">
+    <div class="section-title">
+        <h2>I Nostri Servizi Specializzati</h2>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <h3>🚿 Riparazioni Urgenti</h3>
+            <p>Perdite d'acqua, infiltrazioni e rotture improvvise di tubature. Risolviamo il problema subito.</p>
+        </div>
+        <div class="card">
+            <h3>🔥 Caldaie e Riscaldamento</h3>
+            <p>Assistenza, manutenzione ordinaria e riparazione caldaie di ogni marca a Milano.</p>
+        </div>
+        <div class="card">
+            <h3>🚽 Disotturazioni</h3>
+            <p>Sblocco scarichi wc, lavandini e bidet. Interventi professionali per una pulizia profonda.</p>
+        </div>
+        <div class="card">
+            <h3>🛠️ Rifacimento Bagno</h3>
+            <p>Sostituzione sanitari, rubinetteria e ristrutturazioni complete chiavi in mano.</p>
+        </div>
+    </div>
+</section>
+
+<section class="reviews">
+    <h2>I Nostri Clienti ci Scelgono</h2>
+    <div class="review-box">
+        <div class="stars">★★★★★</div>
+        <p><em>"Servizio impeccabile e professionale. L'intervento è stato tempestivo e il problema risolto in pochissimo tempo. Altamente consigliato per chi cerca un idraulico di fiducia a Milano!"</em></p>
+        <p><strong>- Cliente Soddisfatto (Recensione Certificata)</strong></p>
+    </div>
+</section>
+
+<section id="contatti" class="contact">
+    <div class="info">
+        <h2>Perché scegliere noi?</h2>
+        <p>Siamo una realtà consolidata nel territorio milanese. Offriamo:</p>
+        <ul style="list-style: none; padding: 0;">
+            <li>✅ <strong>Prezzi Trasparenti:</strong> Nessuna sorpresa finale.</li>
+            <li>✅ <strong>Rapidità:</strong> Tecnici dislocati in tutta Milano.</li>
+            <li>✅ <strong>Professionalità:</strong> Clienti soddisfatti al 100%.</li>
+        </ul>
+        <br>
+        <p><strong>Sede Operativa:</strong> Milano (MI)<br>
+        <strong>Telefono:</strong> <a href="tel:+393513764679" style="color: var(--primary);">+39 351 376 4679</a><br>
+        <strong>Orari:</strong> Sempre Aperto (Pronto Intervento)</p>
+    </div>
+    <div class="form-container">
+        <h3>Richiedi un Preventivo</h3>
+        <form>
+            <input type="text" placeholder="Tuo Nome" required>
+            <input type="tel" placeholder="Tuo Numero di Telefono" required>
+            <textarea rows="4" placeholder="Di cosa hai bisogno? (es. riparazione perdita)"></textarea>
+            <button type="submit" class="submit-btn">INVIA RICHIESTA</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 <strong>Idraulica Milano 2000</strong> - Professionalità al tuo servizio.<br>
+    Copertura in tutta Milano e provincia.</p>
+</footer>
+
+</body>
+</html>
